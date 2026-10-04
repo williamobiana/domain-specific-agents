@@ -15,6 +15,12 @@ rules:
   - match_regex: "^Mcconechy's Tyre Servi"
     direction: in
     category: "Unexpected / Refund"
+  - match_regex: "^Payment from SOMTOCHUKWU OBIANA"
+    direction: in
+    category: "Unexpected / Refund"
+  - match_regex: "^Just Be"
+    direction: in
+    category: "Unexpected / Refund"
 
   # Salary
   - match_regex: "^Payment from NATWEST HRPS PAYRO"
@@ -49,6 +55,14 @@ rules:
   - match_regex: "^TransferGo"
     category: "Charity / Donations"
   - match_regex: "^To Ohiole Uanikehi"
+    direction: out
+    category: "Charity / Donations"
+  # Revolut labels the Nigeria Immigration payment with the Dunamis merchant
+  # name — this rule must stay above the Dunamis one.
+  - match_regex: "Psk\\*nigeria Immigratio"
+    direction: out
+    category: "Holidays & Travel"
+  - match_regex: "^Dunamis International Gospel Centre"
     direction: out
     category: "Charity / Donations"
 
@@ -109,7 +123,9 @@ rules:
   - match_regex: "^Sainsburys S Mkts"
     category: "Food Supplies"
   - match_regex: "^Sainsbury's"
-    category: "Food Supplies"  
+    category: "Food Supplies"
+  - match_regex: "^Farmfoods"
+    category: "Food Supplies"
 
   # Eating Out
   - match_regex: "^Dghb Catering"
@@ -165,6 +181,22 @@ rules:
   - match_regex: "^Milano Pizza Kebab"
     category: "Eating Out"
   - match_regex: "^Ali Tandoori"
+    category: "Eating Out"
+  - match_regex: "^Enish Manchester"
+    category: "Eating Out"
+  - match_regex: "^Caff[eè] Nero"
+    category: "Eating Out"
+  - match_regex: "^Fish Haymarket"
+    category: "Eating Out"
+  - match_regex: "^Just Be"
+    direction: out
+    category: "Eating Out"
+  - match_regex: "^Berlin To: Berlin, Botchergate"
+    category: "Eating Out"
+  # NatWest Gogarburn canteen (also appears under the RBS merchant name)
+  - match_regex: "^Nat West Gogarburn"
+    category: "Eating Out"
+  - match_regex: "^The Royal Bank of Scotland To: Nat West Gogarburn"
     category: "Eating Out"
 
   # Eating Out — UK/Canada trip, July 2026
@@ -327,6 +359,19 @@ rules:
     category: "Sundry"
   - match_regex: "Transfer to Karmand Hamza"
     category: "Sundry"
+  - match_regex: "^Transfer to Asos Hasan Mustafa"
+    direction: out
+    category: "Sundry"
+  - match_regex: "^To Rana Khan"
+    direction: out
+    category: "Sundry"
+  - match_regex: "^To Somtochukwu Obiana"
+    direction: out
+    category: "Sundry"
+  - match_regex: "^Cosmic Phones"
+    category: "Sundry"
+  - match_regex: "^Baby Scanning"
+    category: "Sundry"
 
   # Sundry — UK/Canada trip, July 2026
   - match_regex: "^High Street Barber"
@@ -350,6 +395,14 @@ rules:
   - match_regex: "^Steam"
     category: "Gifts/Entertainment/Misc"
   - match_regex: "^Amazon"
+    category: "Gifts/Entertainment/Misc"
+  - match_regex: "^PlayStation"
+    category: "Gifts/Entertainment/Misc"
+  - match_regex: "^Level X"
+    category: "Gifts/Entertainment/Misc"
+  - match_regex: "^TeamSport"
+    category: "Gifts/Entertainment/Misc"
+  - match_regex: "^Massage Chairs"
     category: "Gifts/Entertainment/Misc"
 
   # Gifts/Entertainment/Misc — UK/Canada trip, July 2026
