@@ -22,10 +22,12 @@ rules:
     direction: out
     category: "Rent"
 
-  # Charity / Donations
+  # Gifts / Entertainment / Misc
   - match_regex: "^To Omasirichi Okwu.Boms"
     direction: out
     category: "Gifts/Entertainment/Misc"
+
+  # Charity / Donations    
   - match_regex: "^TransferGo"
     direction: out
     category: "Charity / Donations"
